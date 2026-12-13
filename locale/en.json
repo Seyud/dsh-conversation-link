@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conversation Link",
+    "description": "Peer messaging and hand-off between conversations in one DSH process: an agent can spawn a new conversation and hand a full task/context over to it, message peers, check their progress, and declare standing rules for itself. Address any conversation the workspace shows — first contact links automatically. Same-process only.",
+    "detail": "docs/DETAIL.md"
+  }
+}
