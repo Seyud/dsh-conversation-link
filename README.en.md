@@ -2,6 +2,8 @@
 
 [中文](README.md) | English
 
+> **Provenance & maintenance**: This is a **maintained fork** of the open-source project [`duanyunlun/dsh-conversation-link`](https://github.com/duanyunlun/dsh-conversation-link), originally by **duanyunlun**, under the **MIT** license (copyright remains the original author's — see [LICENSE](LICENSE)). The original upstream repository is no longer publicly reachable; this fork exists to keep the project maintained, with local enhancements and fixes on top (see [LOCAL-CHANGES.md](LOCAL-CHANGES.md)). **This is not the official upstream project** — all credit for the original design and implementation belongs to its author.
+
 > Peer communication, progress checks, and standing rules **between conversations** inside one DeepSeek Harness process — and letting an agent spawn its own successor for a **full hand-off**.
 
 **Let your conversations talk to each other.** Conversations inside one dsh process can discover each other, send messages directly, watch progress, and set rules for themselves — no link step first, and no subagent layer in between.
@@ -28,6 +30,8 @@ Through the application's plugin manager or `dshpm` (published on npm and GitHub
 dshpm install dsh-conversation-link --profile web
 dshpm install github:Seyud/dsh-conversation-link --profile web
 ```
+
+> Note: the npm package `dsh-conversation-link` is the **original author's** release (this fork's enhancements are not published there). To use this maintained fork, install via `github:Seyud/dsh-conversation-link`.
 
 Restart the app afterwards: the desktop host does not hot-reload the profile patch layer.
 

@@ -2,6 +2,8 @@
 
 [English](README.en.md) | 中文
 
+> **来源与维护**：本项目是开源项目 [`duanyunlun/dsh-conversation-link`](https://github.com/duanyunlun/dsh-conversation-link) 的**维护分支（fork）**，原作者 **duanyunlun**，遵循 **MIT** 许可（版权归原作者，见 [LICENSE](LICENSE)）。上游原仓库目前已不再公开可达，本仓库为继续维护而建立，并叠加了本地增强与修复（详见 [LOCAL-CHANGES.md](LOCAL-CHANGES.md)）。**本仓库不是官方原项目**，原始设计与实现的著作权与致谢均归于原作者。
+
 > DeepSeek Harness 里，**对话与对话之间的通信、进度查看与常驻规则**；并让 Agent 自己开新会话，把当前工作**全量交接**给下一个会话继续。
 
 **让对话像同事一样互相说话。** 同一个 dsh 进程里的对话可以互相发现、直接发消息、看对方进度、各自给自己立规矩——不用先连接，也不用套一层子代理。多对话协作、跨会话通信、进度查看与工具护栏，一个插件全包。
@@ -31,6 +33,8 @@ A 对话做总调度：在一个项目里开 B/C/D/E 四个功能对话（平级
 dshpm install dsh-conversation-link --profile web
 dshpm install github:Seyud/dsh-conversation-link --profile web
 ```
+
+> 注：npm 上的 `dsh-conversation-link` 是**原作者**发布的版本（本仓库的增强未同步到该 npm 包）；想使用本仓库的维护版，请用 `github:Seyud/dsh-conversation-link` 这一条安装。
 
 装完**需要重启 DSH**：desktop host 不做 patch 热重载（`apps/desktop-host/src/index.ts` 不调用 `watchUserPatches`，只有 CLI 启动路径会）。
 
