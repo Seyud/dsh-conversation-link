@@ -30,11 +30,11 @@ A 对话做总调度：在一个项目里开 B/C/D/E 四个功能对话（平级
 通过应用的插件管理器或 `dshpm` 安装（发布在 npm 与 GitHub 上）：
 
 ```
-dshpm install dsh-conversation-link --profile web
+dshpm install @seyud/dsh-conversation-link --profile web
 dshpm install github:Seyud/dsh-conversation-link --profile web
 ```
 
-> 注：npm 上的 `dsh-conversation-link` 是**原作者**发布的版本（本仓库的增强未同步到该 npm 包）；想使用本仓库的维护版，请用 `github:Seyud/dsh-conversation-link` 这一条安装。
+> 注：维护版发布在 npm 的 **`@seyud/dsh-conversation-link`**；原始 `dsh-conversation-link` 是原作者上游版本，两者勿混淆。
 
 装完**需要重启 DSH**：desktop host 不做 patch 热重载（`apps/desktop-host/src/index.ts` 不调用 `watchUserPatches`，只有 CLI 启动路径会）。
 

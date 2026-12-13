@@ -29,7 +29,7 @@
  */
 
 window.__ModuleLoader__.load({
-	id: 'dsh-conversation-link',
+	id: '@seyud/dsh-conversation-link',
 	factory: (require) => {
 		var module = { exports: {} }
 		var exports = module.exports

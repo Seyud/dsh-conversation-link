@@ -12,4 +12,4 @@
 # plugin twice.
 - insert:
     - id: conversation-link
-      name: 'dsh-conversation-link'
+      name: '@seyud/dsh-conversation-link'

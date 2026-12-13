@@ -27,11 +27,11 @@ There is no role here. A link is a **name**, not an authority: nothing makes one
 Through the application's plugin manager or `dshpm` (published on npm and GitHub):
 
 ```
-dshpm install dsh-conversation-link --profile web
+dshpm install @seyud/dsh-conversation-link --profile web
 dshpm install github:Seyud/dsh-conversation-link --profile web
 ```
 
-> Note: the npm package `dsh-conversation-link` is the **original author's** release (this fork's enhancements are not published there). To use this maintained fork, install via `github:Seyud/dsh-conversation-link`.
+> Note: the maintained fork is published on npm as **`@seyud/dsh-conversation-link`**; the original `dsh-conversation-link` is the upstream author's package. Don't confuse the two.
 
 Restart the app afterwards: the desktop host does not hot-reload the profile patch layer.
 
